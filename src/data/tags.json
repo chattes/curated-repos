@@ -68,7 +68,8 @@
     "Sellbird \u2013 AI-powered sales prospecting and outreach",
     "Novu \u2013 Customer notifications and payment recovery workflows",
     "Bytebot",
-    "SurfSense"
+    "SurfSense",
+    "career-ops"
   ],
   "ai-skill": [
     "Archify",
@@ -122,7 +123,8 @@
     "Rightsize",
     "Termix",
     "komari",
-    "omni-tools"
+    "omni-tools",
+    "career-ops"
   ],
   "architecture": [
     "Archify",
@@ -348,7 +350,8 @@
     "Rightsize",
     "Plane \u2013 Open-source project management",
     "Glass Keep",
-    "chhoto-url"
+    "chhoto-url",
+    "career-ops"
   ],
   "science": [
     "Archify",
@@ -557,7 +560,8 @@
     "InvokeAI",
     "Dub",
     "RustDesk",
-    "Meilisearch \u2013 AI-powered search for websites"
+    "Meilisearch \u2013 AI-powered search for websites",
+    "career-ops"
   ],
   "audio": [
     "VoiceStudio",
